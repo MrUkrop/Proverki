@@ -1,0 +1,17 @@
+name: AntiCheatCheck
+version: 1.4.0
+main: com.example.anticheatcheck.AntiCheatCheck
+api-version: '1.21'
+author: Example
+description: Плагин для проверки игроков на читы
+
+commands:
+  check:
+    description: Вызвать игрока на проверку
+    usage: /check <игрок>
+  uncheck:
+    description: Освободить игрока с проверки
+    usage: /uncheck <игрок>
+  checkstop:
+    description: Остановить таймер проверки (проверка продолжается без отсчёта)
+    usage: /checkstop <игрок>
